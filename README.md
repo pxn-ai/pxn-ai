@@ -40,17 +40,31 @@
 | Autonomous mobile manipulator | SLRC 2026 | Wheeled autonomous robot with a 3D-printed arm and gripper for the competition arena |
 | Smart classroom power management | ENTC Batch 24, Group 10 | Raspberry Pi 4 counts people with YOLOv8n and ByteTrack and switches lights and fans by occupancy |
 | RC aircraft | Team Mavericks | Fixed-wing RC aircraft built by a mixed mechanical and electronic team |
-| DeepSurv breast prognosis | Team ByteRunners | IEEE EMBS BioFusion Hackathon entry, C-index 0.6641 ([repo](https://github.com/pxn-ai/DeepSurv-Breast-Prognosis)) |
 
 </details>
 
-<img src="assets/sec-toolbox.svg" width="100%" alt="03 Toolbox">
+<img src="assets/sec-repos.svg" width="100%" alt="03 More from my repos: radio, games, AI, self-hosted">
+
+<p align="center">
+  <a href="https://github.com/pxn-ai/ofdma-mesh-chat"><img src="assets/card-ofdma.svg" width="49%" alt="OFDMA Mesh Chat: up to five ANTSDR E200 software radios share one 2 MHz channel at 2.45 GHz with no hub, running a chat app with voice calls, Ludo and a real-time arena battle. GNU Radio, PySide6, C++17, Python."></a>
+  <a href="https://github.com/pxn-ai/last-one-standing"><img src="assets/card-los.svg" width="49%" alt="Last One Standing: a browser voxel battle royale where up to 24 players glide onto a generated 2 km island, loot, drive and outlast the storm. TypeScript, Three.js, Rapier3D, Node.js."></a>
+</p>
+<p align="center">
+  <a href="https://github.com/pxn-ai/Mechabot"><img src="assets/card-mechabot.svg" width="49%" alt="Mecanum robot (Mechabot): a 4WD mecanum rover on an ESP32-S3 that holds its heading with a compass at 50 Hz while strafing in 8 directions, driven from a web app it serves over its own Wi-Fi hotspot."></a>
+  <a href="https://github.com/pxn-ai/DeepSurv-Breast-Prognosis"><img src="assets/card-deepsurv.svg" width="49%" alt="DeepSurv Breast Prognosis, Team ByteRunners, BioFusion Hackathon 2026: Random Survival Forests and DeepSurv predict breast cancer survival risk on METABRIC, best C-index 0.6641."></a>
+</p>
+<p align="center">
+  <a href="https://github.com/pxn-ai/Gallery_Server"><img src="assets/card-gallery.svg" width="49%" alt="Gallery Server: a self-hosted photo and video gallery for Raspberry Pi that installs as a phone app, with five local AI workers for faces, places, captions, duplicates and clutter."></a>
+  <a href="https://github.com/pxn-ai/pi-power-panel"><img src="assets/card-pipanel.svg" width="49%" alt="Pi Power Panel: a live dashboard for a Raspberry Pi 5 showing CPU, GPU, temperature, memory, disk, network and fan speed with a 60-second history. React 19, TypeScript, Tailwind, Recharts."></a>
+</p>
+
+<img src="assets/sec-toolbox.svg" width="100%" alt="04 Toolbox">
 
 <img src="assets/toolbox.svg" width="100%" alt="Toolbox. PCB and hardware: Altium Designer, 2, 4 and 6-layer mixed-signal layout, LTspice, CadQuery, JLCPCB assembly, LCSC sourcing. Embedded: ESP32 and ESP32-S3, RP2354B, STM32, Raspberry Pi, Arduino, FPGA with Quartus Prime. RF and comms: GNU Radio, ANTSDR E200, ADALM-Pluto, DS-CDMA, BPSK to 64-QAM, LDPC coding. AI and vision: PyTorch, TensorFlow and Keras, scikit-learn, Ultralytics YOLO, OpenCV, Edge Impulse. Robotics and simulation: ROS 2, Webots, MATLAB. Languages and tools: Python, C, C++, Rust, C#, Linux, Git.">
 
-<img src="assets/sec-numbers.svg" width="100%" alt="04 By the numbers">
+<img src="assets/sec-numbers.svg" width="100%" alt="05 By the numbers">
 
-<img src="assets/numbers.svg" width="100%" alt="By the numbers: 24 public repositories; 6 copper layers on my densest boards; Dean's List in semesters 1 and 2; 50th island rank in the GCE A/L with a Z-score of 2.7417; 375 kb/s top WaveLink PHY rate; 46th in the SPARK Challenge. Primary language of my public repositories: HTML 6, C++ 5, Python 4, C 2, CMake 2, JavaScript 2, TypeScript 1.">
+<img src="assets/numbers.svg" width="100%" alt="By the numbers: 27 public repositories; 6 copper layers on my densest boards; Dean's List in semesters 1 and 2; 50th island rank in the GCE A/L with a Z-score of 2.7417; 375 kb/s top WaveLink PHY rate; 46th in the SPARK Challenge. Primary language of my public repositories: Python 6, HTML 6, C++ 5, C 2, CMake 2, JavaScript 2, TypeScript 2.">
 
 <details>
 <summary><b>CV highlights</b> (full CV: <a href="https://pxn-ai.github.io/assets/Pasan_Kaluarachchi_CV.pdf">PDF</a>)</summary>
@@ -86,7 +100,7 @@
 </details>
 
 <details>
-<summary><b>All 24 public repositories</b>, grouped</summary>
+<summary><b>All 27 public repositories</b>, grouped</summary>
 <br>
 
 **Radio and communications**
@@ -94,6 +108,7 @@
 | Repository | Language | About |
 | --- | --- | --- |
 | [WaveLink](https://github.com/pxn-ai/WaveLink) | Python | Multi-station DS-CDMA radio network with chat, photos and games |
+| [ofdma-mesh-chat](https://github.com/pxn-ai/ofdma-mesh-chat) | Python | Chat, voice calls and 3D multiplayer games over a 5-radio full-duplex OFDMA mesh on ANTSDR E200 |
 
 **PCB, embedded and robotics**
 
@@ -102,7 +117,7 @@
 | [My_ESP](https://github.com/pxn-ai/My_ESP) |  | Custom ESP32 dev board with a camera connector, SD card reader and an STM32 co-processor |
 | [Sem_02_EDP](https://github.com/pxn-ai/Sem_02_EDP) | C++ | Red Palm Weevil Detector by Team IoTrix, semester 2 Engineering Design Project |
 | [Team_Endurance](https://github.com/pxn-ai/Team_Endurance) | C++ |  |
-| [Mechabot](https://github.com/pxn-ai/Mechabot) | C | 4WD mecanum-wheel robot with an ESP32 Wi-Fi server for remote control |
+| [Mechabot](https://github.com/pxn-ai/Mechabot) | C | 4WD mecanum robot on an ESP32-S3 with compass-held heading and a self-hosted web UI |
 | [2wd_robot](https://github.com/pxn-ai/2wd_robot) | CMake | 2WD robot on a Raspberry Pi Pico 2 with two IBT-2 motor drivers |
 | [Basic_Robot_Arm](https://github.com/pxn-ai/Basic_Robot_Arm) | C++ | 3-servo robot arm on an ESP32-S3 dev board |
 | [Xbotix_Dragonite](https://github.com/pxn-ai/Xbotix_Dragonite) | C++ | Robot code for the Xbotix competition, University of Ruhuna |
@@ -118,7 +133,8 @@
 | [Smart_Fridge](https://github.com/pxn-ai/Smart_Fridge) | Python | Retrofit smart fridge inventory add-on by Smart Freaks |
 | [CubeSat-Dashboard-with-Camera-Feed](https://github.com/pxn-ai/CubeSat-Dashboard-with-Camera-Feed) | HTML | CubeSat ground-station dashboard with a camera feed |
 | [Camera-Stream](https://github.com/pxn-ai/Camera-Stream) | JavaScript | Raspberry Pi camera server that streams over Wi-Fi to a browser |
-| [pi-power-panel](https://github.com/pxn-ai/pi-power-panel) | TypeScript |  |
+| [pi-power-panel](https://github.com/pxn-ai/pi-power-panel) | TypeScript | Live system dashboard for Raspberry Pi 5 |
+| [Gallery_Server](https://github.com/pxn-ai/Gallery_Server) | JavaScript | Self-hosted photo and video gallery for Raspberry Pi with local AI workers |
 
 **AI and data**
 
@@ -128,19 +144,25 @@
 | [House-Price-Prediction-Regression-](https://github.com/pxn-ai/House-Price-Prediction-Regression-) | HTML | Regression model to predict house prices |
 | [Codebots_ModelX](https://github.com/pxn-ai/Codebots_ModelX) | HTML | Team Codebots in the ModelX challenge |
 
+**Games**
+
+| Repository | Language | About |
+| --- | --- | --- |
+| [last-one-standing](https://github.com/pxn-ai/last-one-standing) | TypeScript | Browser voxel battle royale with a Node.js WebSocket server |
+
 **Tools, coursework and more**
 
 | Repository | Language | About |
 | --- | --- | --- |
 | [Auto_wifi_login](https://github.com/pxn-ai/Auto_wifi_login) | Python | Automates public Wi-Fi logins once set up |
 | [term_1_project](https://github.com/pxn-ai/term_1_project) | Python | Group project for term 1 in ENTC, University of Moratuwa |
-| [Gallery_Server](https://github.com/pxn-ai/Gallery_Server) | JavaScript |  |
 | [slice_final](https://github.com/pxn-ai/slice_final) |  |  |
 | [pxn-ai.github.io](https://github.com/pxn-ai/pxn-ai.github.io) | HTML | Source of my portfolio site |
+| [pxn-ai](https://github.com/pxn-ai/pxn-ai) | Python | This profile README and the script that draws its graphics |
 
 </details>
 
-<img src="assets/sec-activity.svg" width="100%" alt="05 Activity: contribution graph">
+<img src="assets/sec-activity.svg" width="100%" alt="06 Activity: contribution graph">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pxn-ai/pxn-ai/output/snake-dark.svg">
